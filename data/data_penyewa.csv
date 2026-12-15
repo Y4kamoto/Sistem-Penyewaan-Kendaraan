@@ -1,0 +1,4 @@
+id_penyewaan,id_pengguna,id_kendaraan,tanggal_sewa,tanggal_jatuh_tempo,tanggal_pengembalian,durasi_sewa,total_biaya_sewa,denda_keterlambatan,total_pembayaran,status_penyewaan,status_pembayaran,metode_pembayaran,tanggal_pembayaran
+S001,P001,K001,2026-11-21 10:00,2026-11-21 12:00,,2,50000,0,,Berlangsung,Belum Dibayar,,
+S002,P006,K003,2026-12-15 20:30:12,2026-12-15 23:30:12,2026-12-15 20:32:05,3,45000.0,0,45000.0,Selesai,Lunas,Mandiri,2026-12-15 20:32:28
+S003,P006,K004,2026-12-15 20:30:23,2026-12-15 21:30:23,,1,27000,0,0,Berlangsung,Belum Dibayar,,

@@ -1,0 +1,8 @@
+id_pengguna,nama_lengkap,username,password,no_telepon,alamat,role
+A001,Admin Sistem,admin,admin123,080000000001,Jambi,ADMIN
+P001,Budi Santoso,budi,123_budi,081234567890,Jambi,PELANGGAN
+P002,Rudi Feb,rudi,123_rudi,081111911,Jambi,PELANGGAN
+P003,Tameo Alferda,Tameo,123_tameo,0811114511,Jambi,PELANGGAN
+P004,kamel Ganteng,kamel,123_kamel,081101111,Jambi,PELANGGAN
+P005,Dea Alifa,dea,123_dea,081113111,Jambi,PELANGGAN
+P006,M Zaki Daisa Ammar,Ammarchoi,cihuyajah,0812345678910,Jambi,PELANGGAN

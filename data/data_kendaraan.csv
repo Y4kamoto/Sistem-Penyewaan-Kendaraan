@@ -1,0 +1,6 @@
+id_kendaraan,jenis_kendaraan,merek,nama_kendaraan,tahun,kondisi,tarif_per_jam,status_kendaraan
+K001,Sepeda Motor,Honda,Vario,2023,Baik,25000,Disewa
+K002,Sepeda Motor,Honda,Beat,2023,Baik,10000,Tersedia
+K003,Sepeda Motor,Honda,Beat,2023,Baik,15000,Tersedia
+K004,Sepeda Motor,Yamaha,Aerox,2023,Baik,27000,Disewa
+K005,Sepeda Motor,Honda,PCX,2023,Perawatan,30000,Tidak Tersedia
